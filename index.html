@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <nav class="navbar">
+      <h1>Break Room Blitz</h1>
+      <ul>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="live.html">Live Match</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+    <section class="card">
+      <h2>Welcome to Break Room Blitz</h2>
+      <p>Test your knowledge of <em>The Office</em>, challenge your friends and discover hidden Easter eggs along the way.  Whether you're flying solo or hosting a live match, we've got a mode for you.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:20px;">
+        <a href="solo.html" style="flex:1; min-width:150px;" class="card">
+          <h3>Solo Play</h3>
+          <p>Play a quick quiz by yourself, anywhere.</p>
+        </a>
+        <a href="live.html" style="flex:1; min-width:150px;" class="card">
+          <h3>Live Match</h3>
+          <p>Host or join a real‑time trivia match with friends.</p>
+        </a>
+        <a href="leaderboard.html" style="flex:1; min-width:150px;" class="card">
+          <h3>Leaderboard</h3>
+          <p>See who tops the charts in solo play.</p>
+        </a>
+        <a href="explore.html" style="flex:1; min-width:150px;" class="card">
+          <h3>Explore</h3>
+          <p>Unlock rooms, discover trivia and find Easter eggs.</p>
+        </a>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Community Hubs</h2>
+      <p>Looking for discussion, resources or fan theories?  Dive into one of our themed hubs:</p>
+      <ul>
+        <li><strong><a href="about-creed.html">Creed Thoughts</a></strong> &ndash; devoted to Creed Bratton and his endless wisdom.</li>
+        <li><strong><a href="about-addicts.html">Office Addicts</a></strong> &ndash; for those who can quote every episode and know every character arc.</li>
+        <li><strong><a href="about-paper.html">The Paper</a></strong> &ndash; deep dives into episodes, timelines and behind‑the‑scenes lore.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Trend Watch</h2>
+      <p>Here are a few hot topics the community is buzzing about this week:</p>
+      <ul>
+        <li>The curious case of <em>Threat Level Midnight</em> and its canonical timeline.</li>
+        <li>Did Jim really hate Toby?  A re‑examination of their interactions.</li>
+        <li>Every reference to Schrute Farms throughout the series.</li>
+        <li>Ranking Dundie Awards by ridiculousness.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Step into the Bar</h2>
+      <p>Tap the tile below to learn more about Poor Richard's Pub, the gang's favourite watering hole.</p>
+      <div class="room-map">
+        <a href="https://theoffice.fandom.com/wiki/Poor_Richard%27s" target="_blank" class="room-tile" style="background:rgba(255,255,255,0.1);">
+          <!-- We can't embed an actual photo due to licensing, so we use a simple colour tile -->
+          <span>Poor Richard's Pub</span>
+        </a>
+      </div>
+    </section>
+  </div>
+  <!-- Load configuration and packs to unlock Explore if needed -->
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+</body>
+</html>

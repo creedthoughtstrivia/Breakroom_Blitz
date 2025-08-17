@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Live Match – Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <!-- Navigation bar reused across pages -->
+    <nav class="navbar">
+      <h1>Break Room Blitz</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+    <!-- Host creation card -->
+    <section class="card">
+      <h2>Host a Live Match</h2>
+      <p>Configure your match and invite players with a code.  You can leave the code and PIN blank and the system will choose defaults.</p>
+      <label for="matchCode">Match Code</label>
+      <input id="matchCode" placeholder="e.g. DUNDER" maxlength="8">
+      <label for="hostPin">Match PIN (optional)</label>
+      <input id="hostPin" placeholder="000000" maxlength="8">
+      <label for="setLive">Question Set</label>
+      <select id="setLive"></select>
+      <label for="countLive">Number of Questions</label>
+      <input id="countLive" type="number" min="3" max="50" placeholder="12">
+      <label for="timePerQ">Time per Question (seconds)</label>
+      <input id="timePerQ" type="number" min="5" max="120" placeholder="25">
+      <button id="btnCreateMatch">Create Match</button>
+    </section>
+    <!-- Join card -->
+    <section class="card">
+      <h2>Join a Match</h2>
+      <p>Enter your name and the code provided by the host to join the lobby.</p>
+      <label for="nameLive">Your Name</label>
+      <input id="nameLive" placeholder="Your name">
+      <label for="codeLive">Match Code</label>
+      <input id="codeLive" placeholder="Code from host" maxlength="8">
+      <button id="btnJoinLive">Join Match</button>
+    </section>
+    <!-- Host controls: hidden until a match is created -->
+    <section id="hostControls" class="card hidden">
+      <h2>Host Controls</h2>
+      <p><strong>Players:</strong> <span id="playerCount">0</span></p>
+      <p><strong>Current Question:</strong> <span id="qIdx">-</span></p>
+      <p><strong>State:</strong> <span id="stateLive">lobby</span></p>
+      <div id="lbLive" class="leaderboard" style="margin-top:10px;"></div>
+      <div style="margin-top:10px;">
+        <button id="btnOpenQ">Open Question</button>
+        <button id="btnCloseQ">Close Question</button>
+        <button id="btnNextQ">Next Question</button>
+        <button id="btnEndQ">End Match</button>
+      </div>
+    </section>
+  </div>
+  <!-- Load configuration and pack definitions before scripts -->
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/live.js"></script>
+</body>
+</html>

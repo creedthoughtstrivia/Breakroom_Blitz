@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Explore – Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <nav class="navbar">
+      <h1>Break Room Blitz</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="live.html">Live Match</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+    <section class="card">
+      <h2>Explore Dunder Mifflin</h2>
+      <p>Choose a location within the Scranton branch to discover trivia, memorable moments and hidden Easter eggs.  Double‑click anywhere on this page for a surprise!</p>
+      <div id="roomList" class="room-map"></div>
+    </section>
+    <section id="roomDetail" class="card hidden">
+      <h3 id="roomDetailTitle"></h3>
+      <p id="roomDetailDesc"></p>
+      <ul id="roomDetailTrivia"></ul>
+      <button id="closeDetail" style="margin-top:10px;">Close</button>
+    </section>
+  </div>
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/explore.js"></script>
+</body>
+</html>

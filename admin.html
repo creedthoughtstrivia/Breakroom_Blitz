@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Admin Panel – Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <nav class="navbar">
+      <h1>Break Room Blitz</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="live.html">Live Match</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+      </ul>
+    </nav>
+    <!-- Login screen -->
+    <section id="loginCard" class="card">
+      <h2>Admin Login</h2>
+      <p>Enter the admin passcode to access configuration settings.</p>
+      <input id="adminCode" type="password" placeholder="Passcode">
+      <button id="btnAdminLogin">Enter</button>
+      <p id="adminError" style="color:#f44336;"></p>
+    </section>
+    <!-- Admin panel -->
+    <section id="adminPanel" class="card hidden">
+      <h2>Admin Panel</h2>
+      <p>Toggle question packs or clear local solo scores.</p>
+      <h3>Question Packs</h3>
+      <div id="packList"></div>
+      <button id="btnSavePacks" style="margin-top:10px;">Save Pack Settings</button>
+      <h3 style="margin-top:20px;">Solo Scores</h3>
+      <button id="btnResetScores">Reset Solo Scores</button>
+    </section>
+  </div>
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

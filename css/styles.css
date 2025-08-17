@@ -1,0 +1,183 @@
+/*
+ * Shared stylesheet for the rebuilt Break Room Blitz web app.
+ *
+ * The design takes inspiration from cosy pub trivia nights.  A dark
+ * wooden palette, warm accents and semi‑transparent cards evoke the feel
+ * of a neighbourhood bar without requiring any external images.  All
+ * components use consistent spacing and sizing to improve readability.
+ */
+
+/* Reset some browser defaults */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #F9F9F9;
+  /* A deep brown gradient suggests a bar counter. If you prefer an
+     image, place it in assets/images and update the url here. */
+  background: linear-gradient(135deg, #2b1d0e 0%, #3e2723 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* A wrapper that adds a translucent backdrop so content stands out
+   against the dark background. */
+.overlay {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  padding: 20px;
+}
+
+/* Top navigation bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 1px;
+  color: #e2b07b;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+.navbar a {
+  color: #F9F9F9;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+.navbar a:hover {
+  color: #e2b07b;
+}
+
+/* Generic card container used throughout the UI */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Hide utility */
+.hidden {
+  display: none !important;
+}
+
+/* Form inputs */
+input, select, textarea {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  margin-bottom: 10px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #F9F9F9;
+}
+input::placeholder, textarea::placeholder {
+  color: #cccccc;
+}
+
+/* Primary buttons */
+button {
+  background: #e2b07b;
+  border: none;
+  color: #222;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin: 5px 0;
+}
+button:hover {
+  background: #f5c58b;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Answer buttons within question cards */
+.answer {
+  background: rgba(255, 255, 255, 0.12);
+  margin: 5px 0;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.answer:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+.answer.selected {
+  background: rgba(82, 179, 217, 0.4);
+}
+.answer.correct {
+  background: rgba(76, 175, 80, 0.5);
+}
+.answer.wrong {
+  background: rgba(244, 67, 54, 0.5);
+}
+
+/* Leaderboard styles */
+.leaderboard {
+  padding: 10px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.leaderboard span {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* Explore page specific styles */
+.room-map {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.room-tile {
+  position: relative;
+  width: 150px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.room-tile:hover {
+  transform: scale(1.05);
+}
+.room-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.7);
+}
+.room-tile span {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  color: #F9F9F9;
+  font-weight: bold;
+  text-shadow: 0 1px 2px #000;
+}

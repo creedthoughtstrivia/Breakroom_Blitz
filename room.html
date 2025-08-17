@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Room – Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <nav class="navbar">
+      <h1>Break Room Blitz</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="live.html">Live Match</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+      </ul>
+    </nav>
+    <section class="card" id="roomStatus">
+      <h2>Live Match</h2>
+      <p id="roomMessage">Connecting…</p>
+      <p><strong>Players:</strong> <span id="playerList">0</span></p>
+    </section>
+    <section id="questionCard" class="card hidden">
+      <h3 id="qPrompt">Question prompt</h3>
+      <div id="qAnswers"></div>
+      <p id="qTimer"></p>
+    </section>
+    <section id="scoreCard" class="card hidden">
+      <h3>Scores</h3>
+      <div id="scoreList" class="leaderboard"></div>
+      <p id="matchStateNote"></p>
+    </section>
+  </div>
+  <!-- Preload config and packs; some pages may rely on this -->
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Solo Play - Break Room Blitz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="overlay">
+    <nav class="navbar">
+      <h1><a href="index.html" style="color:inherit;text-decoration:none;">Break Room Blitz</a></h1>
+      <ul>
+        <li><a href="solo.html">Solo Play</a></li>
+        <li><a href="live.html">Live Match</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about-creed.html">Creed Thoughts</a></li>
+        <li><a href="about-addicts.html">Office Addicts</a></li>
+        <li><a href="about-paper.html">The Paper</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+    <section id="configCard" class="card">
+      <h2>Play Solo</h2>
+      <label>Display Name <input id="nameSolo" placeholder="e.g., Bruce" maxlength="20"></label>
+      <label>Question Set <select id="setSolo"></select></label>
+      <label>Number of Questions <input id="countSolo" type="number" min="5" max="50" value="12"></label>
+      <button id="btnStartSolo">Start Quiz</button>
+    </section>
+    <section id="quizCard" class="card hidden">
+      <div id="quizMeta" style="margin-bottom:10px; font-weight:bold;"></div>
+      <div id="questionBox"></div>
+      <button id="btnNext">Next</button>
+    </section>
+    <section id="resultCard" class="card hidden">
+      <h2>Results</h2>
+      <div id="resultSummary"></div>
+      <button id="btnCopySummary">Copy Summary</button>
+      <h3>Leaderboard (Solo)</h3>
+      <div id="soloLeaderboard" class="leaderboard"></div>
+    </section>
+  </div>
+  <script src="packs/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/solo.js"></script>
+</body>
+</html>
